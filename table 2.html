@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern Seminar Table</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background: #eef2f7;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        /* Main table design */
+        table {
+            width: 700px;
+            margin: auto;
+            background: white;
+            border-spacing: 4px;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px #999,
+                        0 5px 10px #ccc;
+            padding: 8px;
+        }
+
+        /* Table heading */
+        th {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px;
+            border-radius: 6px;
+            text-shadow: 1px 1px 2px #333;
+        }
+
+        /* Table data cells */
+        td {
+            background: #f0f4ff;
+            padding: 12px;
+            text-align: center;
+            border-radius: 6px;
+            box-shadow: 2px 2px 5px #ccc;
+        }
+
+        /* Day column */
+        .day {
+            background: #dbeafe;
+            font-weight: bold;
+            color: #1e40af;
+        }
+
+        /* Hover effect */
+        td:hover {
+            background: #c7d2fe;
+            transform: scale(1.02);
+            transition: 0.3s;
+        }
+
+        /* Topic cells */
+        .topic {
+            color: #4c1d95;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Seminar Schedule Table -->
+    <table>
+
+        <!-- Main Heading -->
+        <tr>
+            <th rowspan="3">Day</th>
+            <th colspan="3">Seminar</th>
+        </tr>
+
+        <!-- Schedule Heading -->
+        <tr>
+            <th colspan="2">Schedule</th>
+            <th rowspan="2">Topic</th>
+        </tr>
+
+        <!-- Time Heading -->
+        <tr>
+            <th>Begin</th>
+            <th>End</th>
+        </tr>
+
+        <!-- Monday Schedule -->
+        <tr>
+            <td rowspan="2" class="day">Monday</td>
+            <td rowspan="2">8:00 a.m.</td>
+            <td rowspan="2">5:00 p.m.</td>
+            <td class="topic">Introduction to XML</td>
+        </tr>
+
+        <tr>
+            <td class="topic">Validity: DTD and Relax NG</td>
+        </tr>
+
+        <!-- Tuesday Schedule -->
+        <tr>
+            <td rowspan="3" class="day">Tuesday</td>
+            <td>8:00 a.m.</td>
+            <td>11:00 a.m.</td>
+            <td rowspan="2" class="topic">XPath</td>
+        </tr>
+
+        <tr>
+            <td>11:00 a.m.</td>
+            <td>2:00 p.m.</td>
+        </tr>
+
+        <tr>
+            <td>2:00 p.m.</td>
+            <td>5:00 p.m.</td>
+            <td class="topic">XSL Transformations</td>
+        </tr>
+
+        <!-- Wednesday Schedule -->
+        <tr>
+            <td class="day">Wednesday</td>
+            <td>8:00 a.m.</td>
+            <td>12:00 p.m.</td>
+            <td class="topic">XSL Formatting Objects</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
